@@ -1,0 +1,1450 @@
+[
+    {
+        "category": "ビジネス",
+        "macro": "A_次世代ビジネストレンド",
+        "micro": "A1_社会イノベーション",
+        "description": "人財・文化に関するイノベーション",
+        "keywords": [
+            {
+                "keyword": "CDO（最高デジタル責任者）",
+                "covered": true
+            },
+            {
+                "keyword": "eスポーツ",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "ビジネス",
+        "macro": "A_次世代ビジネストレンド",
+        "micro": "A1_社会イノベーション",
+        "description": "健康と食に関するイノベーション",
+        "keywords": [
+            {
+                "keyword": "再生医療",
+                "covered": true
+            },
+            {
+                "keyword": "抗体治療",
+                "covered": true
+            },
+            {
+                "keyword": "ゲノム医療法",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "ビジネス",
+        "macro": "A_次世代ビジネストレンド",
+        "micro": "A1_社会イノベーション",
+        "description": "環境と産業に関するイノベーション",
+        "keywords": [
+            {
+                "keyword": "GX",
+                "covered": true
+            },
+            {
+                "keyword": "カーボンニュートラル",
+                "covered": true
+            },
+            {
+                "keyword": "ぺロブスカイト太陽光パネル",
+                "covered": true
+            },
+            {
+                "keyword": "グリーン水素",
+                "covered": true
+            },
+            {
+                "keyword": "人工光合成",
+                "covered": true
+            },
+            {
+                "keyword": "サーキュラーエコノミー",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "ビジネス",
+        "macro": "A_次世代ビジネストレンド",
+        "micro": "A1_社会イノベーション",
+        "description": "経営と金融に関するイノベーション",
+        "keywords": [
+            {
+                "keyword": "フィンテック",
+                "covered": true
+            },
+            {
+                "keyword": "GAFAM",
+                "covered": true
+            },
+            {
+                "keyword": "ビットコイン",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "ビジネス",
+        "macro": "A_次世代ビジネストレンド",
+        "micro": "A1_社会イノベーション",
+        "description": "生活に関するイノベーション",
+        "keywords": [
+            {
+                "keyword": "SDGs",
+                "covered": true
+            },
+            {
+                "keyword": "MaaS",
+                "covered": true
+            },
+            {
+                "keyword": "スマートシティ",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "ビジネス",
+        "macro": "A_次世代ビジネストレンド",
+        "micro": "A2_科学技術イノベーション",
+        "description": "科学・技術に関するイノベーション",
+        "keywords": [
+            {
+                "keyword": "クリスパーキャスナイン",
+                "covered": true
+            },
+            {
+                "keyword": "iPS細胞",
+                "covered": true
+            },
+            {
+                "keyword": "mRNA",
+                "covered": true
+            },
+            {
+                "keyword": "アト秒レーザー",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "ビジネス",
+        "macro": "B_戦略・理論",
+        "micro": "B1_ビジネスイノベーション",
+        "description": "経営とイノベーション戦略",
+        "keywords": [
+            {
+                "keyword": "デジタルトランスフォーメーション",
+                "covered": true
+            },
+            {
+                "keyword": "データ駆動型社会",
+                "covered": true
+            },
+            {
+                "keyword": "モノのデジタル化",
+                "covered": true
+            },
+            {
+                "keyword": "オープンイノベーション",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "ビジネス",
+        "macro": "B_戦略・理論",
+        "micro": "B1_ビジネスイノベーション",
+        "description": "業務プロセスと情報システムのイノベーション",
+        "keywords": [
+            {
+                "keyword": "デジタルツイン",
+                "covered": true
+            },
+            {
+                "keyword": "エコシステム型ビジネス",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "ビジネス",
+        "macro": "B_戦略・理論",
+        "micro": "B1_ビジネスイノベーション",
+        "description": "DXを活用した製品・サービス",
+        "keywords": [
+            {
+                "keyword": "リーンスタートアップ",
+                "covered": true
+            },
+            {
+                "keyword": "AI社会原則",
+                "covered": true
+            },
+            {
+                "keyword": "マルチエクスペリエンス",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "ビジネス",
+        "macro": "B_戦略・理論",
+        "micro": "B1_ビジネスイノベーション",
+        "description": "ビジネスモデルやマーケティングのイノベーション",
+        "keywords": [
+            {
+                "keyword": "シェアリングエコノミー",
+                "covered": true
+            },
+            {
+                "keyword": "サブスク",
+                "covered": true
+            },
+            {
+                "keyword": "D2C",
+                "covered": true
+            },
+            {
+                "keyword": "UI/UX",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "ビジネス",
+        "macro": "B_戦略・理論",
+        "micro": "B1_ビジネスイノベーション",
+        "description": "人財・意識・組織のイノベーション",
+        "keywords": [
+            {
+                "keyword": "ジョブ型雇用",
+                "covered": true
+            },
+            {
+                "keyword": "MOOC",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "ビジネス",
+        "macro": "B_戦略・理論",
+        "micro": "B2_理論・方法論",
+        "description": "ビジネスイノベーションの理論・方法論",
+        "keywords": [
+            {
+                "keyword": "デザイン思考",
+                "covered": true
+            },
+            {
+                "keyword": "ブロックチェーン",
+                "covered": true
+            },
+            {
+                "keyword": "メトカーフの法則",
+                "covered": true
+            },
+            {
+                "keyword": "ベイズ推定",
+                "covered": true
+            },
+            {
+                "keyword": "ムーアの法則",
+                "covered": true
+            },
+            {
+                "keyword": "IMS",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "ビジネス",
+        "macro": "C_業務",
+        "micro": "C1_プロセス・イノベーション",
+        "description": "ロボット技術の活用事例",
+        "keywords": [
+            {
+                "keyword": "デジタル物流（ニトリ）",
+                "covered": true
+            },
+            {
+                "keyword": "再生衣料（ユニクロ）",
+                "covered": true
+            },
+            {
+                "keyword": "AIとロボット革新（ニチレイ）",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "ビジネス",
+        "macro": "C_業務",
+        "micro": "C1_プロセス・イノベーション",
+        "description": "AI/ソフトウェア関連技術の活用事例",
+        "keywords": [
+            {
+                "keyword": "RPA",
+                "covered": true
+            },
+            {
+                "keyword": "ワークマンプラス",
+                "covered": true
+            },
+            {
+                "keyword": "AI発注（セブンイレブン）",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "ビジネス",
+        "macro": "C_業務",
+        "micro": "C1_プロセス・イノベーション",
+        "description": "IoT/ハードウェア関連技術の活用事例",
+        "keywords": [
+            {
+                "keyword": "IoTがもたらすイノベーション",
+                "covered": true
+            },
+            {
+                "keyword": "ギガキャスト（トヨタ）",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "ビジネス",
+        "macro": "C_業務",
+        "micro": "C1_プロセス・イノベーション",
+        "description": "ビッグデータ関連技術の活用事例",
+        "keywords": [
+            {
+                "keyword": "QRコード決済",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "ビジネス",
+        "macro": "C_業務",
+        "micro": "C1_プロセス・イノベーション",
+        "description": "クラウド/開発関連技術の活用事例",
+        "keywords": [
+            {
+                "keyword": "APIエコノミー",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "ビジネス",
+        "macro": "C_業務",
+        "micro": "C1_プロセス・イノベーション",
+        "description": "セキュリティ/ネットワーク技術の活用事例",
+        "keywords": [
+            {
+                "keyword": "メタバース",
+                "covered": true
+            },
+            {
+                "keyword": "医療介護データ活用環境",
+                "covered": true
+            },
+            {
+                "keyword": "プラットフォームビジネス",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "ビジネス",
+        "macro": "D_商品",
+        "micro": "D1_プロダクト・イノベーション",
+        "description": "ロボット関連技術の活用事例",
+        "keywords": [
+            {
+                "keyword": "3Dプリンター",
+                "covered": true
+            },
+            {
+                "keyword": "デリバリーロボット",
+                "covered": true
+            },
+            {
+                "keyword": "手術支援ロボ",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "ビジネス",
+        "macro": "D_商品",
+        "micro": "D1_プロダクト・イノベーション",
+        "description": "AI/ソフトウェア技術の活用事例",
+        "keywords": [
+            {
+                "keyword": "AIアナウンサー",
+                "covered": true
+            },
+            {
+                "keyword": "スマートウォッチ",
+                "covered": true
+            },
+            {
+                "keyword": "スマートリング",
+                "covered": true
+            },
+            {
+                "keyword": "AI読み聞かせスピーカー",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "ビジネス",
+        "macro": "D_商品",
+        "micro": "D1_プロダクト・イノベーション",
+        "description": "IoT/ハードウェア技術の活用事例",
+        "keywords": [
+            {
+                "keyword": "ウェアラブルデバイス",
+                "covered": true
+            },
+            {
+                "keyword": "スマートメーター",
+                "covered": true
+            },
+            {
+                "keyword": "Raspberry Pi",
+                "covered": true
+            },
+            {
+                "keyword": "VRゴーグル",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "ビジネス",
+        "macro": "D_商品",
+        "micro": "D1_プロダクト・イノベーション",
+        "description": "ビッグデータ技術の活用事例",
+        "keywords": [
+            {
+                "keyword": "顧客中心設計",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "ビジネス",
+        "macro": "D_商品",
+        "micro": "D1_プロダクト・イノベーション",
+        "description": "クラウド/開発技術の活用事例",
+        "keywords": [
+            {
+                "keyword": "GitHub",
+                "covered": true
+            },
+            {
+                "keyword": "持続可能な製品開発",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "ビジネス",
+        "macro": "D_商品",
+        "micro": "D1_プロダクト・イノベーション",
+        "description": "セキュリティ/ネットワーク技術の活用事例",
+        "keywords": [
+            {
+                "keyword": "5G技術",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "ビジネス",
+        "macro": "E_サービス",
+        "micro": "E1_ビジネスモデル・イノベーション",
+        "description": "ロボット技術の活用事例",
+        "keywords": [
+            {
+                "keyword": "ロボットタクシー",
+                "covered": true
+            },
+            {
+                "keyword": "ROBORACE",
+                "covered": true
+            },
+            {
+                "keyword": "宇宙ビジネス",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "ビジネス",
+        "macro": "E_サービス",
+        "micro": "E1_ビジネスモデル・イノベーション",
+        "description": "AI/ソフトウェア技術の活用事例",
+        "keywords": [
+            {
+                "keyword": "ポケモンGO",
+                "covered": true
+            },
+            {
+                "keyword": "高血圧治療アプリ",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "ビジネス",
+        "macro": "E_サービス",
+        "micro": "E1_ビジネスモデル・イノベーション",
+        "description": "IoT/ハードウェア技術の活用事例",
+        "keywords": [
+            {
+                "keyword": "IoTビジネスモデル",
+                "covered": true
+            },
+            {
+                "keyword": "IoTプラットフォーム",
+                "covered": true
+            },
+            {
+                "keyword": "見守りサービス",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "ビジネス",
+        "macro": "E_サービス",
+        "micro": "E1_ビジネスモデル・イノベーション",
+        "description": "ビッグデータ技術の活用事例",
+        "keywords": [
+            {
+                "keyword": "フィンテックサービス",
+                "covered": true
+            },
+            {
+                "keyword": "デジタル通貨",
+                "covered": true
+            },
+            {
+                "keyword": "情報銀行",
+                "covered": true
+            },
+            {
+                "keyword": "イーサリアム",
+                "covered": true
+            },
+            {
+                "keyword": "ステーブルコイン",
+                "covered": true
+            },
+            {
+                "keyword": "リーガルテック",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "ビジネス",
+        "macro": "E_サービス",
+        "micro": "E1_ビジネスモデル・イノベーション",
+        "description": "クラウド/開発技術の活用事例",
+        "keywords": [
+            {
+                "keyword": "UberEats",
+                "covered": true
+            },
+            {
+                "keyword": "airbnb",
+                "covered": true
+            },
+            {
+                "keyword": "オンデマンド配車サービス",
+                "covered": true
+            },
+            {
+                "keyword": "組込型金融",
+                "covered": true
+            },
+            {
+                "keyword": "API Gatewayサービス",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "ビジネス",
+        "macro": "E_サービス",
+        "micro": "E1_ビジネスモデル・イノベーション",
+        "description": "セキュリティ/ネットワーク技術の活用事例",
+        "keywords": [
+            {
+                "keyword": "オンライン診療システム",
+                "covered": true
+            },
+            {
+                "keyword": "ビッグデータとデータセキュリティ",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "技術",
+        "macro": "F_IT機器",
+        "micro": "F1_IT機器・サービスのイノベーション",
+        "description": "ロボット技術の活用事例",
+        "keywords": [
+            {
+                "keyword": "ロボットのLLM応用",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "技術",
+        "macro": "F_IT機器",
+        "micro": "F1_IT機器・サービスのイノベーション",
+        "description": "AI/ソフトウェア技術の活用事例",
+        "keywords": [
+            {
+                "keyword": "OSS",
+                "covered": true
+            },
+            {
+                "keyword": "Slack",
+                "covered": true
+            },
+            {
+                "keyword": "対話型AIフレームワーク",
+                "covered": true
+            },
+            {
+                "keyword": "AIアシスタント機能",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "技術",
+        "macro": "F_IT機器",
+        "micro": "F1_IT機器・サービスのイノベーション",
+        "description": "IoT/ハードウェア技術の活用事例",
+        "keywords": [
+            {
+                "keyword": "AI搭載PC",
+                "covered": true
+            },
+            {
+                "keyword": "富岳",
+                "covered": true
+            },
+            {
+                "keyword": "エクサスケールスパコン",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "技術",
+        "macro": "F_IT機器",
+        "micro": "F1_IT機器・サービスのイノベーション",
+        "description": "ビッグデータ技術の活用事例",
+        "keywords": [
+            {
+                "keyword": "DaaS",
+                "covered": true
+            },
+            {
+                "keyword": "DynamoDB",
+                "covered": true
+            },
+            {
+                "keyword": "Cloud BigTable",
+                "covered": true
+            },
+            {
+                "keyword": "Tableau",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "技術",
+        "macro": "F_IT機器",
+        "micro": "F1_IT機器・サービスのイノベーション",
+        "description": "クラウド/開発技術の活用事例",
+        "keywords": [
+            {
+                "keyword": "AWS",
+                "covered": true
+            },
+            {
+                "keyword": "クラウドスパコン",
+                "covered": true
+            },
+            {
+                "keyword": "Box",
+                "covered": true
+            },
+            {
+                "keyword": "Power Apps",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "技術",
+        "macro": "F_IT機器",
+        "micro": "F1_IT機器・サービスのイノベーション",
+        "description": "セキュリティ/ネットワーク技術の活用事例",
+        "keywords": [
+            {
+                "keyword": "ネットワークセキュリティ管理",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "技術",
+        "macro": "G_ロボットとスマートマシーン",
+        "micro": "G1_ロボットとロボット技術",
+        "description": "基礎知識",
+        "keywords": [
+            {
+                "keyword": "ロボット技術",
+                "covered": true
+            },
+            {
+                "keyword": "ソフトウェアロボット",
+                "covered": true
+            },
+            {
+                "keyword": "ヒト型ロボット",
+                "covered": true
+            },
+            {
+                "keyword": "産業用ロボット",
+                "covered": true
+            },
+            {
+                "keyword": "アバターロボット",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "技術",
+        "macro": "G_ロボットとスマートマシーン",
+        "micro": "G1_ロボットとロボット技術",
+        "description": "応用知識",
+        "keywords": [
+            {
+                "keyword": "自律モバイルロボット",
+                "covered": true
+            },
+            {
+                "keyword": "災害救助ロボット",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "技術",
+        "macro": "G_ロボットとスマートマシーン",
+        "micro": "G1_ロボットとロボット技術",
+        "description": "開発知識",
+        "keywords": [
+            {
+                "keyword": "顔認証技術",
+                "covered": true
+            },
+            {
+                "keyword": "ジェスチャーインターフェース",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "技術",
+        "macro": "G_ロボットとスマートマシーン",
+        "micro": "G2_スマートマシーン",
+        "description": "基礎知識",
+        "keywords": [
+            {
+                "keyword": "ドローン",
+                "covered": true
+            },
+            {
+                "keyword": "自動運転",
+                "covered": true
+            },
+            {
+                "keyword": "スマートマシーン",
+                "covered": true
+            },
+            {
+                "keyword": "次世代SDV",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "技術",
+        "macro": "G_ロボットとスマートマシーン",
+        "micro": "G2_スマートマシーン",
+        "description": "応用知識",
+        "keywords": [
+            {
+                "keyword": "空飛ぶクルマ",
+                "covered": true
+            },
+            {
+                "keyword": "自律走行車",
+                "covered": true
+            },
+            {
+                "keyword": "ドローン商用ルール",
+                "covered": true
+            },
+            {
+                "keyword": "eVTOL",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "技術",
+        "macro": "G_ロボットとスマートマシーン",
+        "micro": "G2_スマートマシーン",
+        "description": "開発知識",
+        "keywords": [
+            {
+                "keyword": "自動運転ソフトウェア",
+                "covered": true
+            },
+            {
+                "keyword": "LiDAR",
+                "covered": true
+            },
+            {
+                "keyword": "全固体電池",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "技術",
+        "macro": "H_AIとソフトウェア",
+        "micro": "H1_AI",
+        "description": "基礎知識",
+        "keywords": [
+            {
+                "keyword": "生成AI",
+                "covered": true
+            },
+            {
+                "keyword": "機械学習",
+                "covered": true
+            },
+            {
+                "keyword": "ディープラーニング",
+                "covered": true
+            },
+            {
+                "keyword": "ニューラルネットワーク",
+                "covered": true
+            },
+            {
+                "keyword": "強化学習",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "技術",
+        "macro": "H_AIとソフトウェア",
+        "micro": "H1_AI",
+        "description": "応用知識",
+        "keywords": [
+            {
+                "keyword": "ChatGPT",
+                "covered": true
+            },
+            {
+                "keyword": "AIエージェント",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "技術",
+        "macro": "H_AIとソフトウェア",
+        "micro": "H1_AI",
+        "description": "開発知識",
+        "keywords": [
+            {
+                "keyword": "GPUコンピューティング",
+                "covered": true
+            },
+            {
+                "keyword": "CUDA",
+                "covered": true
+            },
+            {
+                "keyword": "AIチップ",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "技術",
+        "macro": "H_AIとソフトウェア",
+        "micro": "H2_ソフトウェア",
+        "description": "基礎知識",
+        "keywords": [
+            {
+                "keyword": "Python",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "技術",
+        "macro": "H_AIとソフトウェア",
+        "micro": "H2_ソフトウェア",
+        "description": "応用知識",
+        "keywords": [
+            {
+                "keyword": "VR",
+                "covered": true
+            },
+            {
+                "keyword": "AR",
+                "covered": true
+            },
+            {
+                "keyword": "xR技術",
+                "covered": true
+            },
+            {
+                "keyword": "MR",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "技術",
+        "macro": "H_AIとソフトウェア",
+        "micro": "H2_ソフトウェア",
+        "description": "開発知識",
+        "keywords": [
+            {
+                "keyword": "ブレインマシンインターフェース",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "技術",
+        "macro": "I_IoTとハードウェア",
+        "micro": "I1_IoT",
+        "description": "基礎知識",
+        "keywords": [
+            {
+                "keyword": "エッジコンピューティング",
+                "covered": true
+            },
+            {
+                "keyword": "IoT三層構造",
+                "covered": true
+            },
+            {
+                "keyword": "NPU",
+                "covered": true
+            },
+            {
+                "keyword": "新IoT通信方式",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "技術",
+        "macro": "I_IoTとハードウェア",
+        "micro": "I1_IoT",
+        "description": "応用知識",
+        "keywords": [
+            {
+                "keyword": "製造業のサービス化（予知保全）",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "技術",
+        "macro": "I_IoTとハードウェア",
+        "micro": "I1_IoT",
+        "description": "開発知識",
+        "keywords": [
+            {
+                "keyword": "IoTプラットフォーム",
+                "covered": true
+            },
+            {
+                "keyword": "エッジAI",
+                "covered": true
+            },
+            {
+                "keyword": "AIマイコン",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "技術",
+        "macro": "I_IoTとハードウェア",
+        "micro": "I2_ハードウェア",
+        "description": "基礎知識",
+        "keywords": [
+            {
+                "keyword": "IoTデバイス",
+                "covered": true
+            },
+            {
+                "keyword": "量子コンピューター",
+                "covered": true
+            },
+            {
+                "keyword": "AIスパコン",
+                "covered": true
+            },
+            {
+                "keyword": "ARMアーキテクチャ",
+                "covered": true
+            },
+            {
+                "keyword": "量子超越性",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "技術",
+        "macro": "I_IoTとハードウェア",
+        "micro": "I2_ハードウェア",
+        "description": "応用知識",
+        "keywords": [
+            {
+                "keyword": "CMOSセンサー",
+                "covered": true
+            },
+            {
+                "keyword": "ジャイロセンサー",
+                "covered": true
+            },
+            {
+                "keyword": "ToFセンサー",
+                "covered": true
+            },
+            {
+                "keyword": "においセンサー",
+                "covered": true
+            },
+            {
+                "keyword": "国産量子コンピュータ",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "技術",
+        "macro": "I_IoTとハードウェア",
+        "micro": "I2_ハードウェア",
+        "description": "開発知識",
+        "keywords": [
+            {
+                "keyword": "5G対応デバイス",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "技術",
+        "macro": "J_ビッグデータとデータサイエンス",
+        "micro": "J1_ビッグデータ",
+        "description": "基礎知識",
+        "keywords": [
+            {
+                "keyword": "データマイニング",
+                "covered": true
+            },
+            {
+                "keyword": "LLM",
+                "covered": true
+            },
+            {
+                "keyword": "エッジアナリティクス",
+                "covered": true
+            },
+            {
+                "keyword": "データエコシステム",
+                "covered": true
+            },
+            {
+                "keyword": "ビッグデータ解析",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "技術",
+        "macro": "J_ビッグデータとデータサイエンス",
+        "micro": "J1_ビッグデータ",
+        "description": "応用知識",
+        "keywords": [
+            {
+                "keyword": "NFT",
+                "covered": true
+            },
+            {
+                "keyword": "プローブデータ",
+                "covered": true
+            },
+            {
+                "keyword": "NIIデータセット",
+                "covered": true
+            },
+            {
+                "keyword": "オープン地図データセット",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "技術",
+        "macro": "J_ビッグデータとデータサイエンス",
+        "micro": "J1_ビッグデータ",
+        "description": "開発知識",
+        "keywords": [
+            {
+                "keyword": "クレンジング処理",
+                "covered": true
+            },
+            {
+                "keyword": "データエンジニアリング自動化",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "技術",
+        "macro": "J_ビッグデータとデータサイエンス",
+        "micro": "J2_データサイエンス",
+        "description": "基礎知識",
+        "keywords": [
+            {
+                "keyword": "アナリティクス",
+                "covered": true
+            },
+            {
+                "keyword": "データサイエンティスト",
+                "covered": true
+            },
+            {
+                "keyword": "統計と機械学習の関係",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "技術",
+        "macro": "J_ビッグデータとデータサイエンス",
+        "micro": "J2_データサイエンス",
+        "description": "応用知識",
+        "keywords": [
+            {
+                "keyword": "データ分析手法",
+                "covered": true
+            },
+            {
+                "keyword": "クレンジングツール",
+                "covered": true
+            },
+            {
+                "keyword": "データサイエンスツール",
+                "covered": true
+            },
+            {
+                "keyword": "データサイエンスとエネルギー管理",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "技術",
+        "macro": "J_ビッグデータとデータサイエンス",
+        "micro": "J2_データサイエンス",
+        "description": "開発知識",
+        "keywords": [
+            {
+                "keyword": "R言語",
+                "covered": true
+            },
+            {
+                "keyword": "因果推論",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "技術",
+        "macro": "K_クラウドとIT開発",
+        "micro": "K1_クラウドコンピューティング",
+        "description": "基礎知識",
+        "keywords": [
+            {
+                "keyword": "サーバーレス",
+                "covered": true
+            },
+            {
+                "keyword": "分散型クラウド",
+                "covered": true
+            },
+            {
+                "keyword": "量子クラウド",
+                "covered": true
+            },
+            {
+                "keyword": "ハイブリッドクラウド",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "技術",
+        "macro": "K_クラウドとIT開発",
+        "micro": "K1_クラウドコンピューティング",
+        "description": "応用知識",
+        "keywords": [
+            {
+                "keyword": "クラウドネイティブ",
+                "covered": true
+            },
+            {
+                "keyword": "オンプレクラウド",
+                "covered": true
+            },
+            {
+                "keyword": "マルチクラウド",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "技術",
+        "macro": "K_クラウドとIT開発",
+        "micro": "K1_クラウドコンピューティング",
+        "description": "開発知識",
+        "keywords": [
+            {
+                "keyword": "コンテナ型仮想化",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "技術",
+        "macro": "K_クラウドとIT開発",
+        "micro": "K2_IT開発/運用",
+        "description": "基礎知識",
+        "keywords": [
+            {
+                "keyword": "マイクロサービス",
+                "covered": true
+            },
+            {
+                "keyword": "DevOps",
+                "covered": true
+            },
+            {
+                "keyword": "アジャイル開発",
+                "covered": true
+            },
+            {
+                "keyword": "OSS",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "技術",
+        "macro": "K_クラウドとIT開発",
+        "micro": "K2_IT開発/運用",
+        "description": "応用知識",
+        "keywords": [
+            {
+                "keyword": "ノーコード開発ツール",
+                "covered": true
+            },
+            {
+                "keyword": "ローコード開発ツール",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "技術",
+        "macro": "K_クラウドとIT開発",
+        "micro": "K2_IT開発/運用",
+        "description": "構築知識",
+        "keywords": [
+            {
+                "keyword": "GitHub Copilotによる開発",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "技術",
+        "macro": "L_サイバーセキュリティとネットワーク",
+        "micro": "L1_サイバーセキュリティ",
+        "description": "基礎知識",
+        "keywords": [
+            {
+                "keyword": "IoTセキュリティ",
+                "covered": true
+            },
+            {
+                "keyword": "情報セキュリティ",
+                "covered": true
+            },
+            {
+                "keyword": "量子暗号化",
+                "covered": true
+            },
+            {
+                "keyword": "AIセキュリティ",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "技術",
+        "macro": "L_サイバーセキュリティとネットワーク",
+        "micro": "L1_サイバーセキュリティ",
+        "description": "応用知識",
+        "keywords": [
+            {
+                "keyword": "マルウェア対策",
+                "covered": true
+            },
+            {
+                "keyword": "ワナクライ",
+                "covered": true
+            },
+            {
+                "keyword": "DoS/DDoS攻撃",
+                "covered": true
+            },
+            {
+                "keyword": "ランサムウェア",
+                "covered": true
+            },
+            {
+                "keyword": "ディープフェイク",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "技術",
+        "macro": "L_サイバーセキュリティとネットワーク",
+        "micro": "L1_サイバーセキュリティ",
+        "description": "構築知識",
+        "keywords": [
+            {
+                "keyword": "ゼロトラスト",
+                "covered": true
+            },
+            {
+                "keyword": "CSIRT",
+                "covered": true
+            },
+            {
+                "keyword": "EDR",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "技術",
+        "macro": "L_サイバーセキュリティとネットワーク",
+        "micro": "L2_ネットワーク",
+        "description": "基礎知識",
+        "keywords": [
+            {
+                "keyword": "Web3.0",
+                "covered": true
+            },
+            {
+                "keyword": "宇宙通信インフラ",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "技術",
+        "macro": "L_サイバーセキュリティとネットワーク",
+        "micro": "L2_ネットワーク",
+        "description": "応用知識",
+        "keywords": [
+            {
+                "keyword": "5Gネットワーク",
+                "covered": true
+            },
+            {
+                "keyword": "IoT無線通信方式",
+                "covered": true
+            },
+            {
+                "keyword": "5G拡張規格",
+                "covered": true
+            },
+            {
+                "keyword": "低軌道衛星通信",
+                "covered": true
+            },
+            {
+                "keyword": "セキュアプロトコル",
+                "covered": true
+            }
+        ]
+    },
+    {
+        "category": "技術",
+        "macro": "L_サイバーセキュリティとネットワーク",
+        "micro": "L2_ネットワーク",
+        "description": "構築知識",
+        "keywords": [
+            {
+                "keyword": "ネットワークセキュリティのベストプラクティス",
+                "covered": true
+            }
+        ]
+    }
+]
